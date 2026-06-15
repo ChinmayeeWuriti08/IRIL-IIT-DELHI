@@ -1,0 +1,5 @@
+*.mat
+*.avi
+*.png
+*.jpg
+.DS_Store
