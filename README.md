@@ -282,3 +282,45 @@ Plot PC1, PC1+PC2, ..., PC1+...+PC11 to visualize the progressive reconstruction
 </details>
 
 ---
+
+
+
+## 🧪 Experiments & Deep Dives (Rabbit Holes)
+
+> Beyond the weekly tasks, I explored additional questions and tangents.
+
+### What I Tried
+
+- **Exponential Sine (AM Modulation)**  
+  *Result:* Understood positive/negative envelopes.
+
+- **Piecewise Rising-Decaying Waveform**  
+  *Result:* Created a smooth pulse/flash effect.
+
+- **Noisy Square Wave with Mean=250**  
+  *Result:* Failed due to clipping; learned about dynamic range.
+
+### Open Questions (Rabbit Holes)
+
+- How does PCA behave with non-stationary signals?
+- Can we use PCA for real-time video compression?
+- What happens when we add more harmonics beyond the 11th?
+- How does PCA compare to autoencoders for dimensionality reduction?
+
+---
+
+## 📊 Conclusions (So Far)
+
+> These are my current reflections — not final answers, but stepping stones.
+
+### Key Results
+
+- PCA is highly effective for compression (195,582:1 ratio on flower video).
+- With random phases, Fourier harmonics separate cleanly into different PCs.
+- Noise with mean=0 preserves signal integrity better than shifted noise.
+
+### Limitations
+
+- PCA assumes linearity; it may not capture non-linear patterns.
+- Uniform videos yield only 1 PC (limited insight).
+- Reconstruction quality depends heavily on the number of components retained.
