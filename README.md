@@ -19,8 +19,6 @@ Whether you're a reviewer, collaborator, or future version of myself, this repos
 
 ## 🧠 Prerequisites (Background Knowledge)
 ---
-## 📚 Weekly Progress (The Main Narrative)
-
 
 ## 📚 Weekly Progress (The Main Narrative)
 
